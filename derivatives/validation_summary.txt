@@ -1,0 +1,17 @@
+--- Validation Summary ---
+Total issues: 4661
+By severity:
+  ERROR: 1831
+  WARNING: 2609
+  HINT: 11
+  INFO: 210
+By validator:
+  nwbinspector: 2609
+  pynwb: 1818
+  dandi: 211
+  bids-validator-deno: 23
+By standard:
+  N/A: 2609
+  NWB: 1818
+  DANDI-LAYOUT: 211
+  BIDS: 23
